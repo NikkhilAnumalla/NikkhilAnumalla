@@ -1,6 +1,6 @@
-# Hi 👋, I'm Nikhil Anumalla | TE CSE (Data Science) 
+# Hi 👋, I'm Nikhil Anumalla 
 
-### 💻 Aspiring Software Engineer | AI & Machine Learning Enthusiast
+### 💻 TE CSE (Data Science) | Aspiring Engineer | AI & Machine Learning Enthusiast
 
 Passionate about building intelligent applications, exploring Machine Learning, and solving real-world problems through software development.
 
