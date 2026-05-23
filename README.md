@@ -1,4 +1,4 @@
-# Hi 👋, I'm Nikhil Anumalla | Third year CSE (Data Science) 
+# Hi 👋, I'm Nikhil Anumalla | TE CSE (Data Science) 
 
 ### 💻 Aspiring Software Engineer | AI & Machine Learning Enthusiast
 
@@ -28,16 +28,6 @@ Passionate about building intelligent applications, exploring Machine Learning, 
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/pandas-150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-
----
-
-## 📈 GitHub Stats
-
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&theme=dark&hide_border=false&layout=compact)
 
 ---
 
